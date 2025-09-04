@@ -1,0 +1,10 @@
+# ignore all files
+*
+
+# include all folders
+!/packages/**/
+!/src/**/
+
+# include files to format
+!*.ts
+!*.tsx

@@ -1,0 +1,32 @@
+{
+  "name": "webstorm74718",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "18.2.0"
+  },
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^5.2.2",
+    "@types/react": "^18.3.12",
+    "prettier": "^3.6.2"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "22.15.0"
+    },
+    "packageManager": {
+      "name": "pnpm",
+      "version": "10.14.0"
+    }
+  },
+  "scripts": {
+    "prettier:check": "prettier --check .",
+    "prettier:write": "prettier --write ."
+  },
+  "resolutions": {
+    "react": "18.2.0"
+  },
+  "packageManager": "pnpm@10.14.0"
+}
